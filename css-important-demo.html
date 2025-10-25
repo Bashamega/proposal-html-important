@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Important Attribute Demo</title>
+
+    <link rel="stylesheet" href="solarized-theme.css" important="1">
+    <!-- Important stylesheet - should override base-theme.css rules -->
+    <link rel="stylesheet" href="important-overrides.css" important>
+    <!-- Normal stylesheet - loaded first -->
+    <link rel="stylesheet" href="base-theme.css">
+    
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CSS Important Attribute Demo</h1>
+            <p>This demo shows how the proposed <code>important</code> attribute on &lt;link&gt; tags would work.</p>
+        </header>
+
+        <main>
+            <section class="demo-section">
+                <h2>Button Styles</h2>
+                <p>Both buttons use the same CSS classes, but custom.css overrides theme.css:</p>
+                <div class="button-group">
+                    <button class="btn btn-primary">Primary Button</button>
+                    <button class="btn btn-secondary">Secondary Button</button>
+                </div>
+            </section>
+
+            <section class="demo-section">
+                <h2>Card Components</h2>
+                <p>Cards demonstrate how important styles override base theme styles:</p>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Feature Card</h3>
+                        <p>This card shows how custom.css overrides the theme colors and spacing.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                    <div class="card">
+                        <h3>Info Card</h3>
+                        <p>Notice the different background color and border radius from the theme.</p>
+                        <button class="btn btn-small">Read More</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="demo-section">
+                <h2>Typography</h2>
+                <p>Headings and text show the difference between theme and custom styles:</p>
+                <div class="typography-demo">
+                    <h3>Heading Level 3</h3>
+                    <h4>Heading Level 4</h4>
+                    <p class="highlight">This paragraph has a highlight class that gets overridden by custom.css.</p>
+                    <p>Regular paragraph text that also gets styled by custom.css.</p>
+                </div>
+            </section>
+
+            <section class="demo-section">
+                <h2>Form Elements</h2>
+                <p>Form elements demonstrate important attribute behavior:</p>
+                <form class="demo-form">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-input" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" class="form-textarea" placeholder="Your message here"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p><strong>Note:</strong> This is a demonstration of a proposed HTML feature. The <code>important</code> attribute doesn't actually exist yet in browsers.</p>
+        </footer>
+    </div>
+</body>
+</html>
